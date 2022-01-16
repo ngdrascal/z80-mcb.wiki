@@ -31,9 +31,9 @@ DE6A [6A] Port-C<br>
 DE6B [6B] Control Port<br>
 
 ### 8253 (IC-18)
-DE6C [6C] Counter-1<br>
-DE6D [6D] Counter-2<br>
-DE6E [6E] Counter-3<br>
+DE6C [6C] Counter-0<br>
+DE6D [6D] Counter-1<br>
+DE6E [6E] Counter-2<br>
 DE6F [6F] Control Word<br>
 
 ### 9513 (IC-19)
